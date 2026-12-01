@@ -1,4 +1,5 @@
 # Analysis-of-the-Disk-Structure-using-Sleuth-Kit
+
 ## AIM:
 To analyze the disk structure of a given disk image using Sleuth Kit tools in Kali Linux.
 
@@ -70,7 +71,40 @@ fls.exe -r -o 2048 C:\forensics\disk.dd
 icat.exe -o 2048 C:\forensics\disk.dd 6 > C:\forensics\image.jpg
 ```
 ## OUTPUT:
-Disk Structure Analysis Results
+
+
+<img width="228" height="64" alt="image" src="https://github.com/user-attachments/assets/2cb70a4e-588c-4cb6-928d-7c3b605c953b" />
+
+.
+
+
+<img width="508" height="96" alt="image" src="https://github.com/user-attachments/assets/23f5053f-ed52-42ce-a242-b4f3f5e647c7" />
+
+.
+
+
+<img width="550" height="240" alt="image" src="https://github.com/user-attachments/assets/a9089fad-0963-40f0-a4cb-0abc88acee8d" />
+
+.
+
+<img width="673" height="940" alt="image" src="https://github.com/user-attachments/assets/a8aa8647-3911-40eb-97c5-c55e6d55f60c" />
+
+.
+
+
+<img width="1061" height="121" alt="image" src="https://github.com/user-attachments/assets/01a8f95d-ce2b-4afe-b2cd-9cd7ae832169" />
+
+
+.
+
+<img width="962" height="849" alt="image" src="https://github.com/user-attachments/assets/4784dd14-8841-4d84-bd69-02421e6473c6" />
+
+.
+
+<img width="585" height="633" alt="image" src="https://github.com/user-attachments/assets/908ab99f-f18c-40dc-a20d-b2204613b1c2" />
+
+
+
 
 ## RESULT:
 The analysis was performed successfully using Sleuth Kit, and the disk structure was understood in detail.
